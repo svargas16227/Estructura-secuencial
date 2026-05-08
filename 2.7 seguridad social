@@ -1,0 +1,17 @@
+Algoritmo salario
+	Definir sueldo, salud, pension, descuento, neto Como Real
+    
+    Escribir "Ingrese salario:"
+    Leer sueldo
+    
+    salud = sueldo * 0.04
+    pension = sueldo * 0.04
+    descuento = salud + pension
+    neto =sueldo - descuento
+    
+    Escribir "Descuento salud: ", salud
+    Escribir "Descuento pension: ", pension
+    Escribir "Salario neto: ", neto
+	
+	
+FinAlgoritmo

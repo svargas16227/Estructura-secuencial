@@ -1,0 +1,14 @@
+Algoritmo funciones
+	Definir numero, raizCuadrada, cuadrado Como Real
+    
+    Escribir "Ingrese un numero:"
+    Leer numero
+    
+    raizCuadrada =rc(numero)
+    cuadrado <- numero^2
+    
+    Escribir "Raiz cuadrada: ", raizCuadrada
+    Escribir "Cuadrado: ", cuadrado
+	
+	
+FinAlgoritmo

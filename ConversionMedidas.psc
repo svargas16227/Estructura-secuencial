@@ -1,0 +1,16 @@
+Algoritmo ConversionMedidas
+	Definir cm, metros, pulgadas, pies, yardas Como Real
+    
+    Escribir "Ingrese el valor en centímetros:"
+    Leer cm
+    
+    metros <- cm / 100
+    pulgadas <- cm / 2.54
+    pies <- cm / 30.48
+    yardas <- cm / 91.44
+    
+    Escribir "Metros: ", metros
+    Escribir "Pulgadas: ", pulgadas
+    Escribir "Pies: ", pies
+    Escribir "Yardas: ", yardas
+FinAlgoritmo

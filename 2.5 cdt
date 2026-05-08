@@ -1,0 +1,21 @@
+Algoritmo cdt
+	Definir cantidad, porcentaje, dias, intereses, descuento, total Como Real
+    
+    Escribir "Ingrese cantidad invertida:"
+    Leer cantidad
+    
+    Escribir "Ingrese porcentaje de interes (ej: 0.05):"
+    Leer porcentaje
+    
+    Escribir "Ingrese numero de dias:"
+    Leer dias
+    
+    intereses= (cantidad * porcentaje * dias) / 360
+    descuento = intereses * 0.07
+    total = cantidad + (intereses - descuento)
+    
+    Escribir "Intereses: ", intereses
+    Escribir "Total a retirar: ", total
+
+	
+FinAlgoritmo
